@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/LifeOS.v.1/static/css/main.867fd6ed.css",
+    "main.js": "/LifeOS.v.1/static/js/main.11f4154b.js",
+    "index.html": "/LifeOS.v.1/index.html",
+    "main.867fd6ed.css.map": "/LifeOS.v.1/static/css/main.867fd6ed.css.map",
+    "main.11f4154b.js.map": "/LifeOS.v.1/static/js/main.11f4154b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.867fd6ed.css",
+    "static/js/main.11f4154b.js"
+  ]
+}
